@@ -3,26 +3,33 @@ const tileSize = 32;
 const rows = 16;
 const columns = 16;
 
-const board;
-const boardWidth = tileSize * columns; // 32 * 16
-const boardHeight = tileSize * rows; // 32 * 16
-const context;
+const board = () => {
+function boardWidth() = (tileSize * columns) {
+    return boardWitdth;
+};
+//32 * 16
+function boardHeight() = (tileSize * rows) {
+    return boardHeight;
+};
+// 32 * 16
+}; :
+const-context;
 
-//ship
-const shipWidth = tileSize*2;
-const shipHeight = tileSize;
-const shipX = tileSize * columns/2 - tileSize;
-const shipY = tileSize * rows - tileSize*2;
-
-const ship = {
-    x : shipX
-    y : shipY
-    width : shipWidth
+var ship = () => {
+    width = tileSize * 2;
+    height = tileSize* 2;
+    x = tileSize * columns/2 - tileSize;
+y = tileSize * rows - tileSize*2;
+ship = {
+    x : shipX,
+    y : shipY,
+    width : shipWidth,
     height : shipHeight
 };
 
-const shipImg;
-const shipVelocityX = tileSize; //ship moving speed
+const shipImg = tileSize; //ship moving speed
+//*ship
+
 
 //aliens
 const alienArray = [];
