@@ -1,7 +1,7 @@
 <script>
-const tileSize = 32;
-const rows = 16;
-const columns = 16;
+const tileSize = 24;
+const rows = 14;
+const columns = 14;
 
 const board = () => {
 function boardWidth() = (tileSize * columns) {
